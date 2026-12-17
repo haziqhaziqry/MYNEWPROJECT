@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>contact-Student Profile</title>
     <link rel="stylesheet" href="styles.css">
+    
 </head>
 <body>
     <header>
@@ -20,9 +21,10 @@
     <h2>Contact Me</h2>
     <p>Please fill in the form below to send a message or inquiry.</p>
 
-    <form action="#"method="post">
+    <form id="contactForm" action="#" method="post" novalidate>
+        
         <label for="Fullname">Full Name</label>
-        <input type="text" name="Fullname" id="Fullname" placeholder="enter your full name required">
+        <input type="text" name="Fullname" id="Fullname" placeholder="enter your full name" required>
 
         <label for="Email">Email Address</label>
         <input type="text" name="email" id="email" placeholder="example@email.com" required>
@@ -44,6 +46,8 @@
         <button type="Reset" class="btn-reset">Clear form</button>
 
 </form>
+<div id="formMessage" role="status"></div>
+
 </section>
 
 <section>
@@ -70,6 +74,7 @@ Pauh Putra, 02600 Arau, Perlis</p>
 <footer>
     <p>&copy;2026 MUHAMMAD NORHAZIQRY.All Right Reserved</p>
     </footer>
-    
+
+    <script src="script.js"></script>
 </body>
 </html>
