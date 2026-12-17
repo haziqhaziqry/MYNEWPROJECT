@@ -23,14 +23,14 @@
 
     <form id="contactForm" action="#" method="post" novalidate>
         
-        <label for="Fullname">Full Name</label>
-        <input type="text" name="Fullname" id="Fullname" placeholder="enter your full name" required>
+        <label for="fullname">Full Name</label>
+        <input type="text" name="fullname" id="fullname" placeholder="enter your full name" required>
 
-        <label for="Email">Email Address</label>
+        <label for="email">Email Address</label>
         <input type="text" name="email" id="email" placeholder="example@email.com" required>
 
-        <label for="tel">Phone</label>
-        <input type="text" name="tel" id="phone" placeholder="010-3827-415" required>
+        <label for="phone">Phone</label>
+        <input type="text" name="phone" id="phone" placeholder="010-3827-415" required>
 
         <label for="purpose">purpose of contact</label>
         <select name="purpose" id="purpose">
@@ -41,6 +41,8 @@
         </select>
         <label for="message">Message</label>
         <textarea name="message" id="message" rows="5" placeholder="Write your message here..." required></textarea>
+        <p id="charCount">0 / 300 characters</p>
+        
 
         <button type="Submit" class="btn-submit">Send Message</button>
         <button type="Reset" class="btn-reset">Clear form</button>
